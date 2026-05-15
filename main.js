@@ -6,45 +6,6 @@ const multiChoiceNum = 4;
 var questionCounter = 0;
 let correctAnswers = 0;
 
-// class Quiz {
-//     constructor(question, answerArr, correctAnswer){
-//         this.question = question;
-//         this.answerArr = answerArr;
-//         this.correctAnswer = correctAnswer;
-//         //apend the questionCOnt to qui Cont
-//         //append h1 and choice conatiner 
-//         // const questionContainer = quizContainer.createElement("div");
-        
-       
-//     }
-//     getContainer(){
-//         return this.quizContainer; //Everytie Quiz is intialised the parent container is returned
-//     }
-
-// }
-
-// class MultiChoice {
-//     constructor(answerArr, correctAnswer){
-//         this.answerArr = answerArr;
-//         this.correctAnswer = correctAnswer;
-//         //Need to add each answer to an a tag
-//         //Have a record of correcr answer
-//     }
-//     getMultiChoice(){
-
-//     }
-// }
-
-// class Question {
-//     constructor(question){
-//         // this.question = question;
-//         this.h1 = document.createElement("h1");
-//         this.h1.value = question;
-//     }
-//     getTitle(){
-//         return this.h1;
-//     }
-// }
 var createQuiz = () => {
     const h1 = document.createElement("h1");
     const choiceContainer = document.createElement("div");
@@ -126,27 +87,14 @@ var endQuiz = () => {
     quizContainer.replaceChildren()
     // const percentage = 
     quizContainer.innerText = "Correct Answers: " + correctAnswers + "\n Percentage: " + Math.round(correctAnswers/ questionCounter * 100) + "%";
-    if()
-    
 }
 
 var startQuiz = (e) => {
-    // console.log("hello", e.target);
     //create the quiz
     createQuiz();
-    //Update the  elements with proper questions
+    //Start quiz
     updateQuiz();
-
-    // const h1 = document.createElement("h1");
-    // const button = document.createElement("button");
-    // const div = document.createElement("div");
-    // quizContainer.appendChild(h1);
-    // quizContainer.appendChild
-    //Render questions to contaienr
-    //Remove existing child elements first
 }
-
-
 
 startBtn.addEventListener("click", startQuiz);
 
