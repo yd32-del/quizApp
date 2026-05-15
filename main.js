@@ -5,6 +5,7 @@ const startBtn = document.getElementById("start");
 const multiChoiceNum = 4;
 var questionCounter = 0;
 let correctAnswers = 0;
+let startTime;
 
 var createQuiz = () => {
     const h1 = document.createElement("h1");
@@ -84,16 +85,30 @@ var updateQuiz = () => {
 
 var endQuiz = () => {
     console.log("ended");
-    quizContainer.replaceChildren()
-    // const percentage = 
-    quizContainer.innerText = "Correct Answers: " + correctAnswers + "\n Percentage: " + Math.round(correctAnswers/ questionCounter * 100) + "%";
+    var endTime = performance.now();
+    quizContainer.replaceChildren();
+    const percentage = Math.round(correctAnswers/ questionCounter * 100);
+    quizContainer.innerText = "Correct Answers: " + correctAnswers + "\n Percentage: " + percentage + "%";
+
+    //timee taken to complete
+    var time = endTime - startTime;
+    quizContainer.innerText += "\nTime taken to complete quiz: " + Math.round(time/1000) + " seconds!";
+
+     //Pass or fail
+     if(percentage < 50){
+        quizContainer.innerText += "\n You have failed. :(";
+     } else if(percentage >= 50){
+        quizContainer.innerText += "\n You passed! :)";
+     }
 }
 
 var startQuiz = (e) => {
     //create the quiz
     createQuiz();
+    startTime = performance.now();
     //Start quiz
     updateQuiz();
+
 }
 
 startBtn.addEventListener("click", startQuiz);
