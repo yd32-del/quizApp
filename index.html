@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        background-color: #18181b;
+        color:aliceblue;
+        display: flex;
+        flex-direction: column;
+        justify-content: center ;
+        align-items: center;
+    }
+    .container {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+    }
+    .choice-container {
+        display: grid;
+        grid-template-columns: auto auto;
+        grid-template-rows: auto auto;
+        gap: 0.5em;
+    }
+    .choice {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 8em;
+        height: 8em;
+        background-color: rgba(48, 45, 250, 1);
+        /* text-justify: center; */
+    }
+    .choice:hover {
+        background-color: red;
+    }
+    
+</style>
+<body>
+    <h1>Cool Quiz</h1>
+    <button id = "start">Start Quiz</button> 
+    <div class = "container" id = "container">
+        <!-- <h1 id = "question">1st Question</h1> 
+        <div class = "choice-container">
+            <a class = "choice">What</a>
+            <a class = "choice">What</a>
+            <a class = "choice">What</a>
+            <a class = "choice">What</a>
+        </div> 
+        <button>Submit
+        -->
+        
+    </div>
+   
+
+</body>
+<script src = "main.js" type="module"></script>
+</html>

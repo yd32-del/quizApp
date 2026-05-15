@@ -1,0 +1,18 @@
+[
+    {
+        "question": "What does CSS stand for?",
+        "answers":["Cool School Students", "Cascading Style Sheets", "Cascading Style Slops", "Cascading Smooth Styles"],
+        "correctAnswer": "Cascading Style Sheets"
+        
+    },
+    {
+        "question": "What is 4 + 4?",
+        "answers":["1", "2", "8", "9"],
+        "correctAnswer": "8"
+    },
+    {
+        "question": "What is vscode?",
+        "answers":["Integrated Development Environment", "Browser", "Text Editor", "IEE"],
+        "correctAnswer": "Integrated Development Environment"
+    }
+]
